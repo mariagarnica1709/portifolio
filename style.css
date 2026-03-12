@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: url("img/Captura\ de\ tela\ 2026-02-27\ 122343.png") no-repeat center center fixed;
+    background-size: cover;
+}
+
+h1{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    font-size: 60px;
+    margin: 70px 110px 0;
+}
+
+p{
+   font-family: "Montserrat", sans-serif;
+   color: aliceblue;
+}
+
+strong{
+    color: #7b4fa3;
+}
+
+.apresentacao{
+    width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+hr{
+    width: 500px;
+    height: 2px;
+    margin-top: 10px;
+    background-color: aliceblue;
+    border: none;
+}
+
+.paragrafo{
+    font-size: 24px;
+    margin-left: 80px;
+    margin-top: 20px;
+}
+
+p{
+    font-size: 20px;
+    margin-left: 80px;
+    margin-top: 50px;
+}
+
+.div-links{
+    margin-top: 40px;
+    margin-left: 150px;
+    display: flex;
+    gap: 40px;
+    text-align: center;
+    color: aliceblue;
+}
+
+.link{
+    width: 200px;
+    background-color: #cc9eb6;
+    padding: 25px 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    color: aliceblue;
+    text-decoration: none;
+}
+
+.div-links:hover{
+    text-decoration: underline;
+}
